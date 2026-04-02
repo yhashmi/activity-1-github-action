@@ -1,0 +1,25 @@
+name: Run Shell Commands
+on: [push]
+
+jobs:
+  run shell command:
+    runs-on: ubuntu-latest
+    steps:
+      -name: Echo a string
+      run: echo "Hello, Welcome to Agentic DevSecOps"
+      -
+      -
+      -
+      -
+      -
+      -
+      
+      -
+      -
+      -
+      -
+      -
+      -
+      -
+      :wq
+      
